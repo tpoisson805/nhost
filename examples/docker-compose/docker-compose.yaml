@@ -204,7 +204,7 @@ services:
     working_dir: ""
 
   functions:
-    image: nhost/functions:24-1.4.0
+    image: nhost/functions:24-2.3.3
     environment:
       GRAPHITE_WEBHOOK_SECRET: ""
       HASURA_GRAPHQL_ADMIN_SECRET: ${GRAPHQL_ADMIN_SECRET}
