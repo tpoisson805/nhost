@@ -96,7 +96,7 @@ services:
         read_only: false
 
   console:
-    image: nhost/graphql-engine:v2.46.0-ce.cli-migrations-v3
+    image: nhost/graphql-engine:v2.50.3-ce.cli-migrations-v3
     depends_on:
       graphql:
         condition: service_healthy
@@ -254,7 +254,7 @@ services:
         read_only: false
 
   graphql:
-    image: nhost/graphql-engine:v2.46.0-ce
+    image: nhost/graphql-engine:v2.50.3-ce
     depends_on:
       postgres:
         condition: service_healthy
